@@ -49,7 +49,7 @@ export function ProofOfReserves({ status = MOCK_RESERVE_STATUS }: ProofOfReserve
         </p>
         <a
           href="#"
-          className="mt-1.5 flex h-[50px] w-fit items-center gap-2 rounded-md bg-gold px-7 text-[15px] font-semibold text-ink hover:text-ink"
+          className="mt-1.5 flex h-[54px] w-fit items-center gap-2 rounded-md bg-gold px-7 text-base font-semibold text-ink transition-colors hover:bg-gold-light"
         >
           View reserves now
         </a>
@@ -85,7 +85,7 @@ export function ProofOfReserves({ status = MOCK_RESERVE_STATUS }: ProofOfReserve
           ))}
         </div>
 
-        <div className="pt-4 text-[11px] text-muted-2 lg:pt-[18px]">
+        <div className="pt-4 text-[11px] text-muted lg:pt-[18px]">
           * Sample figures for design purposes
         </div>
       </div>

@@ -12,7 +12,7 @@ export function Footer() {
           <div className="font-display text-lg font-bold tracking-wide text-cream">GOTOTO</div>
           <div className="max-w-[400px] text-[13px]">
             A digital token backed by physical gold, operating under Thailand&apos;s digital asset
-            framework · License no. [TBD]
+            framework · License: pending
           </div>
         </div>
 

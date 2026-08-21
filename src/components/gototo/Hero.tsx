@@ -49,13 +49,13 @@ export function Hero() {
       <div className="mt-8 flex flex-col gap-3.5 sm:flex-row lg:mt-[34px]">
         <a
           href="#"
-          className="flex h-[54px] items-center justify-center rounded-md bg-gold px-9 text-base font-semibold text-ink hover:text-ink"
+          className="flex h-[54px] items-center justify-center rounded-md bg-gold px-9 text-base font-semibold text-ink transition-colors hover:bg-gold-light"
         >
           Start saving gold
         </a>
         <a
           href="#"
-          className="flex h-[54px] items-center justify-center gap-2 rounded-md border border-border-strong px-7 text-base font-semibold text-cream hover:text-cream"
+          className="flex h-[54px] items-center justify-center gap-2 rounded-md border border-border-strong px-7 text-base font-semibold text-cream transition-colors hover:border-gold hover:bg-card"
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
             <path

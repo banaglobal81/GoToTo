@@ -17,13 +17,13 @@ export function CtaBand() {
       <div className="mt-2.5 flex flex-col gap-3.5 sm:flex-row">
         <a
           href="#"
-          className="flex h-[54px] items-center justify-center rounded-md bg-gold px-9 text-base font-semibold text-ink hover:text-ink sm:px-[38px]"
+          className="flex h-[54px] items-center justify-center rounded-md bg-gold px-9 text-base font-semibold text-ink transition-colors hover:bg-gold-light sm:px-[38px]"
         >
           Get started
         </a>
         <a
           href="#"
-          className="flex h-[54px] items-center justify-center rounded-md border border-border-strong px-7 text-base font-semibold text-cream hover:text-cream sm:px-[30px]"
+          className="flex h-[54px] items-center justify-center rounded-md border border-border-strong px-7 text-base font-semibold text-cream transition-colors hover:border-gold hover:bg-card sm:px-[30px]"
         >
           Read the policy paper
         </a>

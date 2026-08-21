@@ -22,7 +22,7 @@ export function RedemptionNetwork() {
         </p>
         <div className="mt-2 flex gap-8">
           <div className="flex flex-col gap-0.5">
-            <div className="font-mono text-2xl font-semibold text-cream">[XX]</div>
+            <div className="font-mono text-2xl font-semibold text-cream">TBA</div>
             <div className="text-[13px] text-muted">Partner gold shops at launch</div>
           </div>
           <div className="flex flex-col gap-0.5">
